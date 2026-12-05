@@ -5,10 +5,4 @@
 //! harness reaches in through trait seams, and the workspace's dependency graph
 //! makes the compiler enforce that direction.
 
-#[cfg(test)]
-mod tests {
-    #[test]
-    fn workspace_builds_and_tests_run() {
-        assert_eq!(2 + 2, 4);
-    }
-}
+pub mod log;
