@@ -4,7 +4,7 @@ A Kafka-shaped replicated log engine in Rust, and the verification harness that 
 
 The engine is a durable, segmented, append-only log, replicated with Raft. The harness is the main point of the project: an explicit invariant catalog, a deterministic simulator that runs a whole cluster on a seeded clock, fault injection in the style of FoundationDB's BUGGIFY, and an agent whose changes the harness must accept before they count. Design decisions are recorded in [`docs/adr/`](docs/adr/).
 
-> **Status: early.** The workspace is in place, and the log contract is designed ([ADR 0003](docs/adr/0003-log-record-and-offset-contract.md)). The log itself is being written.
+> **Status: early.** The log contract ([ADR 0003](docs/adr/0003-log-record-and-offset-contract.md)) and an in-memory reference log, `MemLog`, are in place. The disk log is being written.
 
 ## Milestones
 
